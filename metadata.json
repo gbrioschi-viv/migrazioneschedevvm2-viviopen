@@ -1,0 +1,6 @@
+{
+  "name": "Mappa Contratti Viviopen",
+  "description": "Mappa interattiva per monitorare l'attivazione dei contratti Vivisol sulla piattaforma prescrittiva Viviopen, organizzati per regione e tipologia di servizio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
